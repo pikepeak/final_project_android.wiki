@@ -17,4 +17,42 @@
 ![](https://scontent.fbkk5-4.fna.fbcdn.net/v/t1.0-9/24067998_1575781025804831_7897480411962328598_n.jpg?oh=3f0436298abecd70493fb6cdf085c81b&oe=5A8AE59A)
 ![](https://scontent.fbkk5-4.fna.fbcdn.net/v/t1.0-9/24176689_1575781162471484_7222506418740977092_n.jpg?oh=0a15077fc66b8fb53dc08834b277edf8&oe=5ACE541B)
 
+# APIs ที่ใช้งาน
+ใช้API firebase ในการเป็นตัวกลางเก็บข้อมูล
+URL: https://finalprojectgamer.firebaseio.com/
+
+เรียกข้อมูลผู้ใช้
+```
+Parameter: get/users
+```
+```
+Response: {  
+   "37Ec0ICrqiSTBA89Em2O2dauWLM2":{  
+      "appname":"\\k@pikepeak",
+      "desc":"zrim/n*w",
+      "email":"khunach@msn.com",
+      "favgame":"overwatch",
+      "favgroup":"peakteam",
+      "name":"Khunach Lertjindasub",
+      "pic":"1559629684086632"
+   },
+   "kZaYaFqdssTAhk9kVLSaajv24uF2":{  
+      "email":"oat_taweewong@hotmail.com",
+      "name":"Oat'Tawee Tocharoen",
+      "pic":"1386257898149780"
+   },
+   "qjQ13ZdhwGQQbwmrY1DddqSfNz83":{  
+      "appname":"Mastersa Lnwth",
+      "desc":"aaaaaaaaaaaaaaaaaaaaaa\naaaaaaaaaaaa\naaaaa",
+      "email":"58070011@it.kmitl.ac.th",
+      "favgame":"overwatch",
+      "favgroup":"hello",
+      "name":"Mastersa Lnwth",
+      "pic":"105358780247520"
+   }
+}
+```
+# Unit Testing
+เป็นการทำtest การไม่ใส่ค่าเข้ามาใน input ที่กำหนด เพื่อป้องกัน null
+
 

@@ -5,7 +5,6 @@
 4. สามารถเเก้ไขข้อมูลตนเองได้ ดูข้อมูลสมาชิกได้
 # หน้าต่างโปรเเกรม 
 <img src="https://scontent.fbkk5-4.fna.fbcdn.net/v/t1.0-9/24174695_1575781075804826_3747533127583613621_n.jpg?oh=02bb4fdcfdf264bd7b99d9e16d72d002&oe=5AA0AD4A" width="300"><img src="https://scontent.fbkk5-4.fna.fbcdn.net/v/t1.0-9/24174531_1575781142471486_1789824708960757527_n.jpg?oh=197ac88576677c53de648fe95b8481f8&oe=5AD0650E" width="300">
-<img src="https://scontent.fbkk5-4.fna.fbcdn.net/v/t1.0-9/24174531_1575781142471486_1789824708960757527_n.jpg?oh=197ac88576677c53de648fe95b8481f8&oe=5AD0650E" width="300">
 <img src="https://scontent.fbkk5-4.fna.fbcdn.net/v/t1.0-9/24068350_1575780989138168_8033888900882376208_n.jpg?oh=91fb7c81748660ef89e05089df1c8c84&oe=5A994E4F" width="300">
 <img src="https://scontent.fbkk5-4.fna.fbcdn.net/v/t1.0-9/24232433_1575780985804835_306641231081801690_n.jpg?oh=e58dc221a7d34b7fa3d5f4ce52fe4493&oe=5A947ECD" width="300">
 <img src="https://scontent.fbkk5-4.fna.fbcdn.net/v/t1.0-9/24177068_1575780979138169_6230240832390362009_n.jpg?oh=9680a1c3fdd1e68a0e3544fa205c007a&oe=5A974B65" width="300">
